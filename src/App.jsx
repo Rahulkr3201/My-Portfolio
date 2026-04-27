@@ -146,6 +146,9 @@ function App() {
             <a href="#projects" className="nav-link">
               Projects
             </a>
+            <a href="#certifications" className="nav-link">
+              Certifications
+            </a>
             <a href="#achievements" className="nav-link">
               Achievements
             </a>
@@ -194,6 +197,13 @@ function App() {
             onClick={toggleMobileMenu}
           >
             Projects
+          </a>
+          <a
+            href="#certifications"
+            className="mobile-nav-link"
+            onClick={toggleMobileMenu}
+          >
+            Certifications
           </a>
           <a
             href="#achievements"
@@ -295,7 +305,7 @@ function App() {
               </div>
               <div className="hero__cta">
                 <a
-                  href="https://drive.google.com/file/d/145v3nyBxuT4sZ5dPkt9ZKT55Y-ITqmPX/view?usp=drive_link"
+                  href="https://drive.google.com/file/d/1XhOROZn1eHOl9iMlYnQVG8gFn5AGlh-3/view"
                   target="_blank"
                   className="button button--primary"
                 >
@@ -323,20 +333,7 @@ function App() {
               <h2 className="section__title">About Me</h2>
               <div className="section-divider"></div>
               <p>
-                I’m a dedicated Software Developer with a strong foundation in
-                full-stack web development, specializing in technologies like{" "}
-                <span className="highlight">React, Node.js, MongoDB</span>, and{" "}
-                <span className="highlight">Tailwind CSS</span>. Currently
-                pursuing my B.E. at{" "}
-                <span className="highlight">
-                  Ramaiah Institute of Technology
-                </span>
-                , I’ve built and deployed scalable applications, including a{" "}
-                <span className="highlight">grocery delivery platform</span>, a{" "}
-                <span className="highlight">
-                  blockchain-based real estate app
-                </span>
-                , and a <span className="highlight">modern dating app</span>.
+                Proactive <span className="highlight">full-stack developer</span> with 7 months of hands-on experience, committed to building scalable, reliable applications while continuously learning and exploring new technologies. Currently working at <span className="highlight">Aquera</span> on modern <span className="highlight">Angular with RxJS, NgRx</span>, and implementing <span className="highlight">Micro Frontend (MFE)</span> architecture.
               </p>
               <p>
                 With a keen eye for clean design and efficient architecture, I
@@ -358,46 +355,105 @@ function App() {
             <div className="section-divider"></div>
 
             <div className="work__grid">
+              {/* Current Work Experience - Aquera */}
               <div className="work__card card">
                 <div className="work__header">
                   <h3 className="work__role">Frontend Developer Intern</h3>
-                  <span className="work__duration">Aug 2025 – Sep 2025</span>
+                  <span className="work__duration">Jan 2026 – Present</span>
                 </div>
 
-                <p className="work__company">Techlobo Solutions · Remote</p>
+                <p className="work__company">
+                  <a
+                    href="https://www.linkedin.com/company/aquera"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{ color: "var(--accent-color)", textDecoration: "none" }}
+                  >
+                    Aquera
+                  </a>
+                  {" "} · Bengaluru
+                </p>
 
                 <p className="work__description">
-                  Built scalable, SEO-optimized frontend applications using
-                  modern React and Next.js architecture.
+                  Building scalable frontend applications with modern Angular, RxJS, and Micro Frontend (MFE) architecture.
                 </p>
 
                 <ul className="work__list">
                   <li>
-                    Improved SEO and accessibility using{" "}
-                    <strong>Next.js</strong> with server-side rendering.
+                    Built and integrated <strong>Node.js REST APIs</strong> validating endpoints using <strong>Postman</strong>.
                   </li>
                   <li>
-                    Integrated <strong>REST APIs</strong> and managed global
-                    state using
-                    <strong> Redux Toolkit</strong>.
+                    Worked on <strong>Micro Frontend (MFE) architecture</strong> for scalable and modular frontend development.
                   </li>
                   <li>
-                    Developed responsive UI using <strong>Tailwind CSS</strong>{" "}
-                    and animations with <strong>Framer Motion</strong>.
+                    Utilized <strong>modern Angular with RxJS and NgRx</strong> for efficient state management and reactive data handling.
                   </li>
                   <li>
-                    Collaborated using <strong>Git & GitHub</strong> following
-                    clean version control workflows.
+                    Implemented application-wide <strong>WCAG-compliant accessibility (a11y)</strong> to enhance usability and compliance.
+                  </li>
+                  <li>
+                    Handled critical issues and bugs during <strong>Angular 13 to 21 migration</strong>, improving stability using modern Angular.
                   </li>
                 </ul>
 
                 <div className="work__tags">
-                  <span>React</span>
+                  <span>Angular</span>
+                  <span>RxJS</span>
+                  <span>NgRx</span>
+                  <span>Node.js</span>
+                  <span>REST APIs</span>
+                  <span>Postman</span>
+                  <span>MFE</span>
+                  <span>WCAG</span>
+                </div>
+              </div>
+
+              {/* Previous Work Experience - Techlobo */}
+              <div className="work__card card">
+                <div className="work__header">
+                  <h3 className="work__role">Full Stack Developer Intern</h3>
+                  <span className="work__duration">Aug 2025 – Sep 2025</span>
+                </div>
+
+                <p className="work__company">
+                  <a
+                    href="https://www.linkedin.com/company/techlobo/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{ color: "var(--accent-color)", textDecoration: "none" }}
+                  >
+                    Techlobo Solutions
+                  </a>
+                  {" "} · Remote
+                </p>
+
+                <p className="work__description">
+                  Developed full-stack features using React.js and Next.js with Node.js and Express.js backend integration.
+                </p>
+
+                <ul className="work__list">
+                  <li>
+                    Developed full-stack features using <strong>React.js and Next.js</strong> with <strong>Node.js and Express.js</strong> backend integration.
+                  </li>
+                  <li>
+                    Improved <strong>SEO and performance</strong> using Next.js SSR and dynamic routing techniques.
+                  </li>
+                  <li>
+                    Integrated and tested <strong>REST APIs</strong> using <strong>Postman</strong> with efficient state management via Redux Toolkit.
+                  </li>
+                  <li>
+                    Built responsive and high-performance UI ensuring smooth UX and optimized load times.
+                  </li>
+                </ul>
+
+                <div className="work__tags">
+                  <span>React.js</span>
                   <span>Next.js</span>
+                  <span>Node.js</span>
+                  <span>Express.js</span>
                   <span>Redux Toolkit</span>
                   <span>Tailwind CSS</span>
-                  <span>Framer Motion</span>
-                  <span>REST APIs</span>
+                  <span>Postman</span>
                 </div>
               </div>
             </div>
@@ -430,16 +486,17 @@ function App() {
                 </div>
                 <h3 className="skill__title">Frontend</h3>
                 <ul className="skill__list">
-                  <li>React.js </li>
-                  <li>Redux </li>
-                  <li>JavaScript (ES6+)</li>
-
+                  <li>Angular</li>
+                  <li>React.js</li>
                   <li>Next.js</li>
-                  <li>Server Side Rendering </li>
-                  <li>Search Engine Optimization </li>
-
+                  <li>Redux & NgRx</li>
+                  <li>RxJS</li>
+                  <li>JavaScript (ES6+)</li>
+                  <li>TypeScript</li>
                   <li>Tailwind CSS</li>
-                  <li>framer motion</li>
+                  <li>Framer Motion</li>
+                  <li>Micro Frontend (MFE)</li>
+                  <li>WCAG Accessibility</li>
                 </ul>
               </div>
               <div className="skill__card card">
@@ -449,12 +506,13 @@ function App() {
                 <h3 className="skill__title">Backend</h3>
                 <ul className="skill__list">
                   <li>Node.js</li>
-                  <li>Express </li>
-                  <li>Web Sockets</li>
-                  <li>Google firebase</li>
-                  <li>RESTful APIs</li>
-                  <li>Jason Web Token</li>
-                  <li>Microservice Co</li>
+                  <li>Express.js</li>
+                  <li>REST APIs</li>
+                  <li>WebSockets</li>
+                  <li>Authentication (JWT)</li>
+                  <li>API Integration</li>
+                  <li>Firebase</li>
+                  <li>Microservices</li>
                 </ul>
               </div>
               <div className="skill__card card">
@@ -477,28 +535,31 @@ function App() {
                 <ul className="skill__list">
                   <li>C++</li>
                   <li>JavaScript</li>
+                  <li>TypeScript</li>
                   <li>C</li>
                   <li>Python</li>
                   <li>HTML5</li>
-                  <li>Css</li>
+                  <li>CSS3</li>
+                  <li>SQL</li>
                 </ul>
               </div>
               <div className="skill__card card">
                 <div className="skill__icon">
                   <FontAwesomeIcon icon="tools" />
                 </div>
-                <h3 className="skill__title">Tools & technologies</h3>
+                <h3 className="skill__title">Tools & Platforms</h3>
                 <ul className="skill__list">
-                  <li>Web3</li>
-                  <li>blockchain</li>
-                  <li>Git</li>
-                  <li>Github</li>
-                  <li>Visual Studio Code</li>
-                  <li>intelliJ IDEA</li>
+                  <li>Git & GitHub</li>
+                  <li>Bitbucket</li>
                   <li>Postman</li>
-                  <li>Stripe</li>
+                  <li>VS Code</li>
+                  <li>IntelliJ IDEA</li>
                   <li>Vercel</li>
-                  <li>Google Firebase</li>
+                  <li>Netlify</li>
+                  <li>Firebase</li>
+                  <li>Stripe</li>
+                  <li>Web3</li>
+                  <li>Blockchain</li>
                 </ul>
               </div>
             </div>
@@ -517,10 +578,13 @@ function App() {
                   <span className="timeline__date">Education</span>
                   <h3 className="timeline__title">Academic Background</h3>
                   <p className="timeline__company">
-                    Ramaiah Institute of Technology, Bangalore
+                    Ramaiah Institute of Technology, Bengaluru
                   </p>
                   <p className="timeline__description">
-                    B.E. Electronics & Telecommunications (2022 - 2026 Expected)
+                    Bachelor of Engineering in Electronics & Telecommunications (2022 - 2026)
+                  </p>
+                  <p className="timeline__description" style={{ marginTop: '5px' }}>
+                    <strong>CGPA: 8.3</strong>
                   </p>
                   <hr className="timeline-divider" />
                   <p className="timeline__company">
@@ -549,41 +613,13 @@ function App() {
               <div className="achievement__card card">
                 <h3>'I Love Hackathon' - 3rd Position</h3>
                 <p>
-                  Secured the 3rd position in the highly competitive 'I Love
-                  Hackathon' Bangalore edition, competing against over 923 teams
-                  from around the country. The hackathon was based on Web3 and
-                  blockchain, showcasing exceptional problem-solving skills and
-                  innovative approaches.
+                  Secured 3rd place in the highly competitive 'I Love Hackathon' (Bangalore edition), competing against 900+ teams. The hackathon was based on Web3 and blockchain, showcasing exceptional problem-solving skills and innovative approaches.
                 </p>
               </div>
               <div className="achievement__card card">
                 <h3>ESG AI Hackathon - IIT Madras</h3>
                 <p>
-                  Recognized for outstanding teamwork and problem-solving
-                  abilities in the ESG AI-based hackathon hosted at IIT Madras.
-                  The event focused on leveraging AI for Environmental, Social,
-                  and Governance (ESG) issues, and my team was commended for
-                  presenting a strong, impactful solution.
-                </p>
-              </div>
-              <div className="achievement__card card">
-                <h3>Sensory Expedition - 2nd Position</h3>
-                <p>
-                  Earned the 2nd position in the prestigious Sensory Expedition
-                  event, organized by the IEEE Sensor Council. The competition
-                  tested participants' ability to develop innovative solutions
-                  using sensory technology, and I was part of a team that
-                  demonstrated great creativity and technical expertise.
-                </p>
-              </div>
-              <div className="achievement__card card">
-                <h3>GDSC Coding Event - 1st Position</h3>
-                <p>
-                  Clinched the 1st position in a highly competitive coding event
-                  organized by the Google Developer Students Club (GDSC) at RIT.
-                  This event challenged participants with complex coding
-                  problems, and my team was able to excel through strategic
-                  planning and efficient execution.
+                  Recognized for outstanding teamwork and exceptional performance at the ESG AI-based hackathon hosted at IIT Madras. The event focused on leveraging AI for Environmental, Social, and Governance (ESG) issues.
                 </p>
               </div>
             </div>
@@ -788,6 +824,67 @@ function App() {
                   </div>
                 </div>
               </article>
+            </div>
+          </div>
+        </section>
+
+        {/* Certifications Section */}
+        <section id="certifications" className="certifications section">
+          <div className="container">
+            <h2 className="section__title">Certifications</h2>
+            <div className="section-divider"></div>
+            <div className="certifications__grid">
+              <div className="cert__card card">
+                <div className="cert__icon">
+                  <FontAwesomeIcon icon={["fab", "react"]} />
+                </div>
+                <h3 className="cert__title">Namaste React</h3>
+                <p className="cert__issuer">NamasteDev</p>
+                <p className="cert__description">Complete React course covering modern React patterns, hooks, and best practices.</p>
+                <a
+                  href="https://namastedev.com/rahulofficial3200/certificates/namaste-react"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="cert__link"
+                  aria-label="Namaste React Certificate"
+                >
+                  <FontAwesomeIcon icon="external-link-alt" /> View Certificate
+                </a>
+              </div>
+              <div className="cert__card card">
+                <div className="cert__icon">
+                  <FontAwesomeIcon icon="server" />
+                </div>
+                <h3 className="cert__title">Namaste Node.js</h3>
+                <p className="cert__issuer">NamasteDev</p>
+                <p className="cert__description">Complete Node.js course covering backend development, Express.js, and REST APIs.</p>
+                <a
+                  href="https://namastedev.com/rahulofficial3200/certificates/namaste-node"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="cert__link"
+                  aria-label="Namaste Node.js Certificate"
+                >
+                  <FontAwesomeIcon icon="external-link-alt" /> View Certificate
+                </a>
+              </div>
+              <div className="cert__card card">
+                <div className="cert__icon">
+                  <FontAwesomeIcon icon="layer-group" />
+                </div>
+                <h3 className="cert__title">Angular Deep Dive</h3>
+                <p className="cert__issuer">Udemy</p>
+                <p className="cert__description">Angular Beginner to Advanced course (Angular 21) covering modern Angular patterns and best practices.</p>
+                <a
+                  href="https://www.udemy.com/course/angular-course/?src=sac&kw=angular&couponCode=CM260427IN"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="cert__link"
+                  aria-label="Angular Deep Dive Certificate"
+                >
+                  <FontAwesomeIcon icon="external-link-alt" /> View Course
+                </a>
+              </div>
             </div>
           </div>
         </section>

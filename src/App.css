@@ -452,6 +452,79 @@ body.light-theme .hero-background-shapes { opacity: 0.3; }
 }
 body.light-theme .project__tags span { background-color: hsl(var(--hue-color), 30%, 92%); color: var(--accent-color-alt); border-color: hsl(var(--hue-color), 30%, 85%); }
 
+/*=============== CERTIFICATIONS SECTION ===============*/
+.certifications__grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--sp-2-5);
+}
+
+.cert__card {
+    display: flex;
+    flex-direction: column;
+    padding: var(--sp-2);
+    text-align: center;
+    transition: var(--transition-base);
+}
+
+.cert__card:hover {
+    transform: translateY(-5px);
+}
+
+.cert__icon {
+    font-size: 2.5rem;
+    color: var(--accent-color);
+    margin-bottom: var(--sp-1-5);
+    display: block;
+}
+
+.cert__title {
+    font-size: 1.2rem;
+    font-weight: var(--font-semi-bold);
+    color: var(--title-color);
+    margin-bottom: var(--sp-0-5);
+}
+
+.cert__issuer {
+    font-size: var(--small-font-size);
+    color: var(--text-color-muted);
+    margin-bottom: var(--sp-1);
+    font-weight: var(--font-medium);
+}
+
+.cert__description {
+    font-size: var(--small-font-size);
+    color: var(--text-color);
+    margin-bottom: var(--sp-1-5);
+    line-height: 1.6;
+    flex-grow: 1;
+}
+
+.cert__link {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--sp-0-5);
+    padding: var(--sp-0-75) var(--sp-1-5);
+    background-color: var(--accent-color);
+    color: var(--accent-text-color);
+    border-radius: var(--border-radius-md);
+    text-decoration: none;
+    font-size: var(--small-font-size);
+    font-weight: var(--font-medium);
+    transition: var(--transition-base);
+    border: 1px solid var(--accent-color);
+}
+
+.cert__link:hover {
+    background-color: var(--accent-color-alt);
+    transform: scale(1.05);
+}
+
+body.light-theme .cert__card {
+    background-color: hsl(var(--hue-color), 40%, 98%);
+    border: 1px solid hsl(var(--hue-color), 30%, 90%);
+}
+
 /*=============== CONTACT SECTION ===============*/
 .contact-container { max-width: 700px; margin: 0 auto; }
 .contact-content { text-align: center; }
